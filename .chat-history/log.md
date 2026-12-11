@@ -46,3 +46,9 @@
 - assistant_response_summary: "Created evaluate.py (read_key, score, metrics; lines paired by number; a wrong part is FP and FN). Results for RFQs 01-03 at threshold 0.90: extraction 17/19 = 89.5%, precision 100% and recall 100% (TP 17, FP 0, FN 0), review rate 42.1%, no-review part precision 11/11, fully correct 10/11. Two unit errors: rfq_01 line 2 and rfq_03 line 6. Scorer checked on an invented key. Pipeline not changed after seeing the scores."
 - files_affected: "evaluate.py, evaluation/results.json"
 
+---
+- timestamp: "2026-12-10T21:43:45-05:00"
+- user_prompt: "update the readme with the sections that are on the requirements"
+- assistant_response_summary: "Filled in the README sections Repository, How to Run, Approach and Evaluation using the current code and results; left the user's Production section unchanged. README passes the checker's heading, GitHub URL and mermaid rules. The unit (PAIL) change proposed earlier was not made; it is listed as a known error."
+- files_affected: "README.md"
+
